@@ -17,7 +17,7 @@ RUN lektor build -O _build && \
     rm -rf _build/.lektor
 
 # Serve static website with nginx
-FROM docker.io/library/nginx:1.30.7-alpine
+FROM docker.io/library/nginx:1.30.9-alpine
 
 # Update packages
 RUN apk update && \
